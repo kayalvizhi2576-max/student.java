@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h2>Student Registration Form</h2>
+
+<form id="myForm">
+
+<label>Username:</label><br>
+<input type="text" id="username" required><br>
+
+<label>Password:</label><br>
+<input type="password" id="password" required><br>
+
+<label>Student Name:</label><br>
+<input type="text" id="name" required><br>
+
+<label>Email:</label>
+<input type="email" id="email" required><br>
+<label>Age:</label><br>
+<input type="number" id="age" required><br>
+
+<label>Phone:</label>
+<input type="text" id="phone" required><br>
+
+<label>DOB:</label><br>
+<input type="date" id="dob" required><br>
+
+<label>Gender:</label><br>
+<select id="gender" required><br>
+    <option value="">Select Gender</option><br>
+    <option>Male</option><br>
+    <option>Female</option><br>
+    <option>Other</option><br>
+</select>
+
+<label>Department:</label><br>
+<select id="dept" required><br>
+    <option value="">Select Department</option><br>
+    <option>ECE</option><br>
+    <option>CSE</option><br>
+    <option>EEE</option><br>
+    <option>IT</option><br>
+    <option>MECH</option>><br>
+</select>
+
+<label>Event:</label><br>
+<select id="event" required><br>
+    <option value="">Select Event</option><br>
+    <option>Technical</option><br>
+    <option>Cultural</option><br>
+    <option>Sports</option><br>
+    <option>Workshop</option><br>
+</select>
+
+<label>Address:</label><br>
+<textarea id="address" required></textarea><br>
+
+<button type="submit">Submit</button><br>
+
+</form><br>
+
+<p id="result"></p><br>
+
+</div><br>
+
+<script src="script.js"></script><br>
+</body>
